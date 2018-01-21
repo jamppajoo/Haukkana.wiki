@@ -1,0 +1,1 @@
+Haukkana is Android application school project which purpose was to find discounts in nearby area. Project was done with visual designer students in our school. 
